@@ -5,3 +5,5 @@ This guide originally started in a [PokéMMO Forum's post created by xStarr.](ht
 We decided to continue this excellent work by organizing it and displaying it somewhere easily accessible by the entire community, where everyone can contribute, any time. That's why we created this repository.
 
 You can check the project's progress [here](https://github.com/xSyvered/PokeMMO/projects/1).
+
+You can download all the documents associated with this project [here](https://drive.google.com/file/d/1blqOa3aG7mtcpGKnR9BswcAfkhuH-N7Q/view?usp=sharing).
